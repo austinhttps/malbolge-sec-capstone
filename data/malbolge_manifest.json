@@ -1,0 +1,56 @@
+[
+  {
+    "filename": "hello_world.mb",
+    "size_bytes": 182,
+    "stdin": "",
+    "expected_stdout": "Hello, World!",
+    "steps_executed": 182,
+    "status": "SUCCESS",
+    "description": "Synthesized linear Malbolge program outputting 'Hello, World!'"
+  },
+  {
+    "filename": "hello_short.mb",
+    "size_bytes": 64,
+    "stdin": "",
+    "expected_stdout": "Hello World!",
+    "steps_executed": 40,
+    "status": "SUCCESS",
+    "description": "Classic 64-byte compact Malbolge 'Hello World!' program"
+  },
+  {
+    "filename": "hello_classic.mb",
+    "size_bytes": 131,
+    "stdin": "",
+    "expected_stdout": "Hello World!",
+    "steps_executed": 75,
+    "status": "SUCCESS",
+    "description": "Classic 130-byte Andrew Cooke / Esolang Malbolge 'Hello World!'"
+  },
+  {
+    "filename": "cat_echo.mb",
+    "size_bytes": 65,
+    "stdin": "MALBOLGE-SEC-CAPSTONE-ECHO-TEST!",
+    "expected_stdout": "MALBOLGE-SEC-CAPSTONE-ECHO-TEST!",
+    "steps_executed": 65,
+    "status": "SUCCESS",
+    "description": "32-character bounded Malbolge stream echo routine"
+  },
+  {
+    "filename": "truth_machine.mb",
+    "size_bytes": 37,
+    "stdin": "0",
+    "expected_stdout": "TM:0",
+    "steps_executed": 37,
+    "status": "SUCCESS",
+    "description": "Malbolge truth-machine zero-input terminating routine"
+  },
+  {
+    "filename": "compact_output.mb",
+    "size_bytes": 175,
+    "stdin": "",
+    "expected_stdout": "MALBOLGE-SEC-OK",
+    "steps_executed": 175,
+    "status": "SUCCESS",
+    "description": "Synthesized compact Malbolge status banner emitter"
+  }
+]

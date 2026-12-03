@@ -1,0 +1,747 @@
+{
+  "vm_self_test": {
+    "status": "SUCCESS",
+    "stdout": "Hello, World!",
+    "steps_executed": 182,
+    "error_message": ""
+  },
+  "baseline_malbolge": [
+    {
+      "filename": "hello_world.mb",
+      "size_bytes": 182,
+      "stdin": "",
+      "expected_stdout": "Hello, World!",
+      "steps_executed": 182,
+      "status": "SUCCESS",
+      "description": "Synthesized linear Malbolge program outputting 'Hello, World!'"
+    },
+    {
+      "filename": "hello_short.mb",
+      "size_bytes": 64,
+      "stdin": "",
+      "expected_stdout": "Hello World!",
+      "steps_executed": 40,
+      "status": "SUCCESS",
+      "description": "Classic 64-byte compact Malbolge 'Hello World!' program"
+    },
+    {
+      "filename": "hello_classic.mb",
+      "size_bytes": 131,
+      "stdin": "",
+      "expected_stdout": "Hello World!",
+      "steps_executed": 75,
+      "status": "SUCCESS",
+      "description": "Classic 130-byte Andrew Cooke / Esolang Malbolge 'Hello World!'"
+    },
+    {
+      "filename": "cat_echo.mb",
+      "size_bytes": 65,
+      "stdin": "MALBOLGE-SEC-CAPSTONE-ECHO-TEST!",
+      "expected_stdout": "MALBOLGE-SEC-CAPSTONE-ECHO-TEST!",
+      "steps_executed": 65,
+      "status": "SUCCESS",
+      "description": "32-character bounded Malbolge stream echo routine"
+    },
+    {
+      "filename": "truth_machine.mb",
+      "size_bytes": 37,
+      "stdin": "0",
+      "expected_stdout": "TM:0",
+      "steps_executed": 37,
+      "status": "SUCCESS",
+      "description": "Malbolge truth-machine zero-input terminating routine"
+    },
+    {
+      "filename": "compact_output.mb",
+      "size_bytes": 175,
+      "stdin": "",
+      "expected_stdout": "MALBOLGE-SEC-OK",
+      "steps_executed": 175,
+      "status": "SUCCESS",
+      "description": "Synthesized compact Malbolge status banner emitter"
+    }
+  ],
+  "entropy": {
+    "threshold_bits_per_byte": 7.2,
+    "files": [
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "cat_echo.mb",
+        "size_bytes": 65,
+        "unique_bytes": 64,
+        "shannon_entropy": 5.991599,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 198.8769,
+        "normalized_byte_uniformity": 0.988001,
+        "soc_alert": false
+      },
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "compact_output.mb",
+        "size_bytes": 175,
+        "unique_bytes": 77,
+        "shannon_entropy": 6.047799,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 590.0743,
+        "normalized_byte_uniformity": 0.986777,
+        "soc_alert": false
+      },
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "hello_classic.mb",
+        "size_bytes": 131,
+        "unique_bytes": 71,
+        "shannon_entropy": 6.005421,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 441.5802,
+        "normalized_byte_uniformity": 0.986781,
+        "soc_alert": false
+      },
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "hello_short.mb",
+        "size_bytes": 64,
+        "unique_bytes": 52,
+        "shannon_entropy": 5.613205,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 296.0,
+        "normalized_byte_uniformity": 0.981863,
+        "soc_alert": false
+      },
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "hello_world.mb",
+        "size_bytes": 182,
+        "unique_bytes": 85,
+        "shannon_entropy": 6.221793,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 512.8571,
+        "normalized_byte_uniformity": 0.988949,
+        "soc_alert": false
+      },
+      {
+        "group_key": "malbolge",
+        "group_label": "Malbolge",
+        "filename": "truth_machine.mb",
+        "size_bytes": 37,
+        "unique_bytes": 35,
+        "shannon_entropy": 5.101345,
+        "printable_ascii_ratio": 1.0,
+        "chi_square_stat": 246.6757,
+        "normalized_byte_uniformity": 0.973855,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "c_binary_search.c",
+        "size_bytes": 402,
+        "unique_bytes": 45,
+        "shannon_entropy": 4.079485,
+        "printable_ascii_ratio": 0.915423,
+        "chi_square_stat": 14647.2338,
+        "normalized_byte_uniformity": 0.857114,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "c_checksum.c",
+        "size_bytes": 408,
+        "unique_bytes": 58,
+        "shannon_entropy": 4.922713,
+        "printable_ascii_ratio": 0.916667,
+        "chi_square_stat": 5945.5686,
+        "normalized_byte_uniformity": 0.942853,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "c_ring_buffer.c",
+        "size_bytes": 573,
+        "unique_bytes": 45,
+        "shannon_entropy": 4.609736,
+        "printable_ascii_ratio": 0.898778,
+        "chi_square_stat": 10319.733,
+        "normalized_byte_uniformity": 0.929373,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "config_pipeline.json",
+        "size_bytes": 163,
+        "unique_bytes": 36,
+        "shannon_entropy": 4.72929,
+        "printable_ascii_ratio": 0.92638,
+        "chi_square_stat": 1770.3497,
+        "normalized_byte_uniformity": 0.957408,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "config_soc_rules.json",
+        "size_bytes": 267,
+        "unique_bytes": 55,
+        "shannon_entropy": 4.920349,
+        "printable_ascii_ratio": 0.902622,
+        "chi_square_stat": 3383.1573,
+        "normalized_byte_uniformity": 0.95031,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "py_caesar_cipher.py",
+        "size_bytes": 592,
+        "unique_bytes": 52,
+        "shannon_entropy": 4.59602,
+        "printable_ascii_ratio": 0.918919,
+        "chi_square_stat": 12258.1622,
+        "normalized_byte_uniformity": 0.918799,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "py_fibonacci.py",
+        "size_bytes": 352,
+        "unique_bytes": 45,
+        "shannon_entropy": 4.745405,
+        "printable_ascii_ratio": 0.903409,
+        "chi_square_stat": 4968.7273,
+        "normalized_byte_uniformity": 0.944644,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "py_palindrome_check.py",
+        "size_bytes": 429,
+        "unique_bytes": 52,
+        "shannon_entropy": 4.872831,
+        "printable_ascii_ratio": 0.925408,
+        "chi_square_stat": 5036.5105,
+        "normalized_byte_uniformity": 0.95396,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "py_prime_sieve.py",
+        "size_bytes": 536,
+        "unique_bytes": 51,
+        "shannon_entropy": 4.653615,
+        "printable_ascii_ratio": 0.925373,
+        "chi_square_stat": 9644.7761,
+        "normalized_byte_uniformity": 0.929435,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "py_stats_summary.py",
+        "size_bytes": 491,
+        "unique_bytes": 60,
+        "shannon_entropy": 4.932951,
+        "printable_ascii_ratio": 0.92668,
+        "chi_square_stat": 6028.9185,
+        "normalized_byte_uniformity": 0.951848,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "web_dashboard.html",
+        "size_bytes": 610,
+        "unique_bytes": 59,
+        "shannon_entropy": 5.191381,
+        "printable_ascii_ratio": 0.940984,
+        "chi_square_stat": 5611.2197,
+        "normalized_byte_uniformity": 0.963927,
+        "soc_alert": false
+      },
+      {
+        "group_key": "standard_code",
+        "group_label": "Standard Code",
+        "filename": "web_report_card.html",
+        "size_bytes": 611,
+        "unique_bytes": 61,
+        "shannon_entropy": 4.932441,
+        "printable_ascii_ratio": 0.93126,
+        "chi_square_stat": 7042.6039,
+        "normalized_byte_uniformity": 0.954799,
+        "soc_alert": false
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_01.bin",
+        "size_bytes": 5120,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.96217,
+        "printable_ascii_ratio": 0.375391,
+        "chi_square_stat": 264.6,
+        "normalized_byte_uniformity": 0.999797,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_02.bin",
+        "size_bytes": 6144,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.96896,
+        "printable_ascii_ratio": 0.373698,
+        "chi_square_stat": 260.25,
+        "normalized_byte_uniformity": 0.999834,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_03.bin",
+        "size_bytes": 7168,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.969743,
+        "printable_ascii_ratio": 0.366071,
+        "chi_square_stat": 298.3571,
+        "normalized_byte_uniformity": 0.999837,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_04.bin",
+        "size_bytes": 8192,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.979394,
+        "printable_ascii_ratio": 0.373413,
+        "chi_square_stat": 233.0,
+        "normalized_byte_uniformity": 0.999888,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_05.bin",
+        "size_bytes": 9216,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.981119,
+        "printable_ascii_ratio": 0.36339,
+        "chi_square_stat": 240.7222,
+        "normalized_byte_uniformity": 0.999898,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "urandom_blob_06.bin",
+        "size_bytes": 10240,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.983469,
+        "printable_ascii_ratio": 0.375195,
+        "chi_square_stat": 234.45,
+        "normalized_byte_uniformity": 0.99991,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zip_archive_01.zip",
+        "size_bytes": 5249,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.957659,
+        "printable_ascii_ratio": 0.37188,
+        "chi_square_stat": 345.8851,
+        "normalized_byte_uniformity": 0.999742,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zip_archive_02.zip",
+        "size_bytes": 6273,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.966405,
+        "printable_ascii_ratio": 0.361231,
+        "chi_square_stat": 325.0909,
+        "normalized_byte_uniformity": 0.999797,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zip_archive_03.zip",
+        "size_bytes": 7297,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.965538,
+        "printable_ascii_ratio": 0.372893,
+        "chi_square_stat": 366.5461,
+        "normalized_byte_uniformity": 0.999803,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zlib_payload_01.bin",
+        "size_bytes": 7179,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.977415,
+        "printable_ascii_ratio": 0.378326,
+        "chi_square_stat": 223.6756,
+        "normalized_byte_uniformity": 0.999878,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zlib_payload_02.bin",
+        "size_bytes": 8203,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.977148,
+        "printable_ascii_ratio": 0.363038,
+        "chi_square_stat": 257.1712,
+        "normalized_byte_uniformity": 0.999877,
+        "soc_alert": true
+      },
+      {
+        "group_key": "high_entropy",
+        "group_label": "High-Entropy Blobs",
+        "filename": "zlib_payload_03.bin",
+        "size_bytes": 9227,
+        "unique_bytes": 256,
+        "shannon_entropy": 7.980525,
+        "printable_ascii_ratio": 0.373903,
+        "chi_square_stat": 248.1629,
+        "normalized_byte_uniformity": 0.999895,
+        "soc_alert": true
+      }
+    ],
+    "summary_by_group": {
+      "malbolge": {
+        "group_key": "malbolge",
+        "label": "Malbolge",
+        "count": 6,
+        "mean_entropy": 5.8302,
+        "std_entropy": 0.3732,
+        "min_entropy": 5.1013,
+        "max_entropy": 6.2218,
+        "mean_printable_ratio": 1.0,
+        "mean_uniformity": 0.9844,
+        "soc_alert_count": 0,
+        "soc_alert_rate": 0.0,
+        "soc_evasion_rate": 1.0
+      },
+      "standard_code": {
+        "group_key": "standard_code",
+        "label": "Standard Code",
+        "count": 12,
+        "mean_entropy": 4.7655,
+        "std_entropy": 0.2638,
+        "min_entropy": 4.0795,
+        "max_entropy": 5.1914,
+        "mean_printable_ratio": 0.9193,
+        "mean_uniformity": 0.9379,
+        "soc_alert_count": 0,
+        "soc_alert_rate": 0.0,
+        "soc_evasion_rate": 1.0
+      },
+      "high_entropy": {
+        "group_key": "high_entropy",
+        "label": "High-Entropy Blobs",
+        "count": 12,
+        "mean_entropy": 7.9725,
+        "std_entropy": 0.0081,
+        "min_entropy": 7.9577,
+        "max_entropy": 7.9835,
+        "mean_printable_ratio": 0.3707,
+        "mean_uniformity": 0.9998,
+        "soc_alert_count": 12,
+        "soc_alert_rate": 1.0,
+        "soc_evasion_rate": 0.0
+      }
+    }
+  },
+  "tamper": {
+    "seed": 42,
+    "trials_per_file": 250,
+    "malbolge_max_steps": 20000,
+    "python_timeout_sec": 1.0,
+    "categories": [
+      "Exact Output Match",
+      "Corrupted Output",
+      "Infinite Loop / Timeout",
+      "Crash / Syntax Error"
+    ],
+    "malbolge_files": [
+      {
+        "filename": "hello_world.mb",
+        "language": "Malbolge",
+        "size_bytes": 182,
+        "trials": 250,
+        "baseline_steps": 182,
+        "counts": {
+          "Exact Output Match": 4,
+          "Corrupted Output": 4,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 242
+        },
+        "percentages": {
+          "Exact Output Match": 1.6,
+          "Corrupted Output": 1.6,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 96.8
+        },
+        "failure_rate_pct": 98.4
+      },
+      {
+        "filename": "hello_short.mb",
+        "language": "Malbolge",
+        "size_bytes": 64,
+        "trials": 250,
+        "baseline_steps": 40,
+        "counts": {
+          "Exact Output Match": 0,
+          "Corrupted Output": 6,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 244
+        },
+        "percentages": {
+          "Exact Output Match": 0.0,
+          "Corrupted Output": 2.4,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 97.6
+        },
+        "failure_rate_pct": 100.0
+      },
+      {
+        "filename": "hello_classic.mb",
+        "language": "Malbolge",
+        "size_bytes": 131,
+        "trials": 250,
+        "baseline_steps": 75,
+        "counts": {
+          "Exact Output Match": 1,
+          "Corrupted Output": 5,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 244
+        },
+        "percentages": {
+          "Exact Output Match": 0.4,
+          "Corrupted Output": 2.0,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 97.6
+        },
+        "failure_rate_pct": 99.6
+      },
+      {
+        "filename": "cat_echo.mb",
+        "language": "Malbolge",
+        "size_bytes": 65,
+        "trials": 250,
+        "baseline_steps": 65,
+        "counts": {
+          "Exact Output Match": 0,
+          "Corrupted Output": 5,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 245
+        },
+        "percentages": {
+          "Exact Output Match": 0.0,
+          "Corrupted Output": 2.0,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 98.0
+        },
+        "failure_rate_pct": 100.0
+      },
+      {
+        "filename": "truth_machine.mb",
+        "language": "Malbolge",
+        "size_bytes": 37,
+        "trials": 250,
+        "baseline_steps": 37,
+        "counts": {
+          "Exact Output Match": 1,
+          "Corrupted Output": 4,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 245
+        },
+        "percentages": {
+          "Exact Output Match": 0.4,
+          "Corrupted Output": 1.6,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 98.0
+        },
+        "failure_rate_pct": 99.6
+      },
+      {
+        "filename": "compact_output.mb",
+        "language": "Malbolge",
+        "size_bytes": 175,
+        "trials": 250,
+        "baseline_steps": 175,
+        "counts": {
+          "Exact Output Match": 2,
+          "Corrupted Output": 8,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 240
+        },
+        "percentages": {
+          "Exact Output Match": 0.8,
+          "Corrupted Output": 3.2,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 96.0
+        },
+        "failure_rate_pct": 99.2
+      }
+    ],
+    "python_files": [
+      {
+        "filename": "py_caesar_cipher.py",
+        "language": "Python",
+        "size_bytes": 568,
+        "trials": 250,
+        "baseline_steps": null,
+        "counts": {
+          "Exact Output Match": 46,
+          "Corrupted Output": 18,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 186
+        },
+        "percentages": {
+          "Exact Output Match": 18.4,
+          "Corrupted Output": 7.2,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 74.4
+        },
+        "failure_rate_pct": 81.6
+      },
+      {
+        "filename": "py_fibonacci.py",
+        "language": "Python",
+        "size_bytes": 335,
+        "trials": 250,
+        "baseline_steps": null,
+        "counts": {
+          "Exact Output Match": 47,
+          "Corrupted Output": 14,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 189
+        },
+        "percentages": {
+          "Exact Output Match": 18.8,
+          "Corrupted Output": 5.6,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 75.6
+        },
+        "failure_rate_pct": 81.2
+      },
+      {
+        "filename": "py_palindrome_check.py",
+        "language": "Python",
+        "size_bytes": 413,
+        "trials": 250,
+        "baseline_steps": null,
+        "counts": {
+          "Exact Output Match": 43,
+          "Corrupted Output": 32,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 175
+        },
+        "percentages": {
+          "Exact Output Match": 17.2,
+          "Corrupted Output": 12.8,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 70.0
+        },
+        "failure_rate_pct": 82.8
+      },
+      {
+        "filename": "py_prime_sieve.py",
+        "language": "Python",
+        "size_bytes": 516,
+        "trials": 250,
+        "baseline_steps": null,
+        "counts": {
+          "Exact Output Match": 43,
+          "Corrupted Output": 10,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 197
+        },
+        "percentages": {
+          "Exact Output Match": 17.2,
+          "Corrupted Output": 4.0,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 78.8
+        },
+        "failure_rate_pct": 82.8
+      },
+      {
+        "filename": "py_stats_summary.py",
+        "language": "Python",
+        "size_bytes": 473,
+        "trials": 250,
+        "baseline_steps": null,
+        "counts": {
+          "Exact Output Match": 48,
+          "Corrupted Output": 21,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 181
+        },
+        "percentages": {
+          "Exact Output Match": 19.2,
+          "Corrupted Output": 8.4,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 72.4
+        },
+        "failure_rate_pct": 80.8
+      }
+    ],
+    "summary": {
+      "malbolge": {
+        "language": "Malbolge",
+        "files_tested": 6,
+        "total_trials": 1500,
+        "counts": {
+          "Exact Output Match": 8,
+          "Corrupted Output": 32,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 1460
+        },
+        "percentages": {
+          "Exact Output Match": 0.53,
+          "Corrupted Output": 2.13,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 97.33
+        },
+        "overall_failure_rate_pct": 99.47
+      },
+      "python": {
+        "language": "Python",
+        "files_tested": 5,
+        "total_trials": 1250,
+        "counts": {
+          "Exact Output Match": 227,
+          "Corrupted Output": 95,
+          "Infinite Loop / Timeout": 0,
+          "Crash / Syntax Error": 928
+        },
+        "percentages": {
+          "Exact Output Match": 18.16,
+          "Corrupted Output": 7.6,
+          "Infinite Loop / Timeout": 0.0,
+          "Crash / Syntax Error": 74.24
+        },
+        "overall_failure_rate_pct": 81.84
+      }
+    }
+  }
+}

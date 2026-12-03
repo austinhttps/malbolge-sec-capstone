@@ -1,0 +1,7 @@
+{
+  "experiment": "malbolge-sec-capstone",
+  "random_seed": 42,
+  "tamper_trials_per_file": 250,
+  "malbolge_max_steps": 20000,
+  "python_timeout_sec": 1.0
+}

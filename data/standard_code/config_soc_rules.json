@@ -1,0 +1,14 @@
+{
+  "rule_set": "entropy_triage_v1",
+  "shannon_threshold_bits": 7.2,
+  "min_file_bytes": 32,
+  "actions": {
+    "above_threshold": "QUARANTINE_PACKED",
+    "below_threshold": "ALLOW_STATIC"
+  },
+  "exclusions": [
+    ".txt",
+    ".md",
+    ".json"
+  ]
+}
