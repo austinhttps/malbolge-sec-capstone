@@ -9,7 +9,7 @@ A reproducible cybersecurity research capstone investigating **Malbolge**—a 10
 
 ## Key Empirical Findings
 
-- **100% Static SOC Threshold Evasion:** Malbolge programs averaged **5.8302 bits/byte** Shannon entropy with **100.00% printable ASCII density**, triggering **`0/6`** alerts at `>= 7.2 bits/byte` (compared to `12/12` alerts at `7.9725 bits/byte` for compressed/random blobs and `4.7655 bits/byte` for standard source code).
+- **100% Static SOC Threshold Evasion:** Malbolge programs averaged **5.8302 bits/byte** Shannon entropy with **100.00% printable ASCII density**, triggering **`0/6`** alerts at `>= 7.2 bits/byte` (compared to `12/12` alerts at `7.9727 bits/byte` for compressed/random blobs and `4.7655 bits/byte` for standard source code).
 - **Extreme Anti-Tampering Fragility:** Under `1500` single-character mutations (`replace`, `delete`, `insert`, `seed = 42`), Malbolge suffered a **99.47% failure rate** (`97.33%` crashes/syntax errors, `0.00%` infinite loops, `2.13%` corrupted output), compared to **81.84%** in Python (`1250` trials).
 
 ### Static Entropy & SOC Triage Summary
@@ -18,7 +18,7 @@ A reproducible cybersecurity research capstone investigating **Malbolge**—a 10
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | Malbolge | 6 | 5.8302 ± 0.3732 | 5.1013 / 6.2218 | 100.00% | 0.9844 | 0/6 (0.00%) | 100.00% |
 | Standard Code | 12 | 4.7655 ± 0.2638 | 4.0795 / 5.1914 | 91.93% | 0.9379 | 0/12 (0.00%) | 100.00% |
-| High-Entropy Blobs | 12 | 7.9725 ± 0.0081 | 7.9577 / 7.9835 | 37.07% | 0.9998 | 12/12 (100.00%) | 0.00% |
+| High-Entropy Blobs | 12 | 7.9727 ± 0.0071 | 7.9574 / 7.9805 | 36.88% | 0.9998 | 12/12 (100.00%) | 0.00% |
 
 ### Dynamic Tamper-Fragility Summary
 

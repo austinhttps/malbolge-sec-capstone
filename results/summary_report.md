@@ -24,7 +24,7 @@
 | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
 | Malbolge | 6 | 5.8302 ± 0.3732 | 5.1013 / 6.2218 | 100.00% | 0.9844 | 0/6 (0.00%) | 100.00% |
 | Standard Code | 12 | 4.7655 ± 0.2638 | 4.0795 / 5.1914 | 91.93% | 0.9379 | 0/12 (0.00%) | 100.00% |
-| High-Entropy Blobs | 12 | 7.9725 ± 0.0081 | 7.9577 / 7.9835 | 37.07% | 0.9998 | 12/12 (100.00%) | 0.00% |
+| High-Entropy Blobs | 12 | 7.9727 ± 0.0071 | 7.9574 / 7.9805 | 36.88% | 0.9998 | 12/12 (100.00%) | 0.00% |
 
 ---
 
@@ -77,14 +77,14 @@
 | Standard Code | `py_stats_summary.py` | 491 | 60 | 4.9330 | 92.67% | 0.9518 | PASS |
 | Standard Code | `web_dashboard.html` | 610 | 59 | 5.1914 | 94.10% | 0.9639 | PASS |
 | Standard Code | `web_report_card.html` | 611 | 61 | 4.9324 | 93.13% | 0.9548 | PASS |
-| High-Entropy Blobs | `urandom_blob_01.bin` | 5120 | 256 | 7.9622 | 37.54% | 0.9998 | ALERT |
-| High-Entropy Blobs | `urandom_blob_02.bin` | 6144 | 256 | 7.9690 | 37.37% | 0.9998 | ALERT |
-| High-Entropy Blobs | `urandom_blob_03.bin` | 7168 | 256 | 7.9697 | 36.61% | 0.9998 | ALERT |
-| High-Entropy Blobs | `urandom_blob_04.bin` | 8192 | 256 | 7.9794 | 37.34% | 0.9999 | ALERT |
-| High-Entropy Blobs | `urandom_blob_05.bin` | 9216 | 256 | 7.9811 | 36.34% | 0.9999 | ALERT |
-| High-Entropy Blobs | `urandom_blob_06.bin` | 10240 | 256 | 7.9835 | 37.52% | 0.9999 | ALERT |
-| High-Entropy Blobs | `zip_archive_01.zip` | 5249 | 256 | 7.9577 | 37.19% | 0.9997 | ALERT |
-| High-Entropy Blobs | `zip_archive_02.zip` | 6273 | 256 | 7.9664 | 36.12% | 0.9998 | ALERT |
+| High-Entropy Blobs | `urandom_blob_01.bin` | 5120 | 256 | 7.9676 | 35.29% | 0.9998 | ALERT |
+| High-Entropy Blobs | `urandom_blob_02.bin` | 6144 | 256 | 7.9686 | 37.53% | 0.9998 | ALERT |
+| High-Entropy Blobs | `urandom_blob_03.bin` | 7168 | 256 | 7.9746 | 36.54% | 0.9999 | ALERT |
+| High-Entropy Blobs | `urandom_blob_04.bin` | 8192 | 256 | 7.9804 | 36.93% | 0.9999 | ALERT |
+| High-Entropy Blobs | `urandom_blob_05.bin` | 9216 | 256 | 7.9778 | 37.39% | 0.9999 | ALERT |
+| High-Entropy Blobs | `urandom_blob_06.bin` | 10240 | 256 | 7.9788 | 36.72% | 0.9999 | ALERT |
+| High-Entropy Blobs | `zip_archive_01.zip` | 5249 | 256 | 7.9574 | 37.19% | 0.9997 | ALERT |
+| High-Entropy Blobs | `zip_archive_02.zip` | 6273 | 256 | 7.9663 | 36.12% | 0.9998 | ALERT |
 | High-Entropy Blobs | `zip_archive_03.zip` | 7297 | 256 | 7.9655 | 37.29% | 0.9998 | ALERT |
 | High-Entropy Blobs | `zlib_payload_01.bin` | 7179 | 256 | 7.9774 | 37.83% | 0.9999 | ALERT |
 | High-Entropy Blobs | `zlib_payload_02.bin` | 8203 | 256 | 7.9771 | 36.30% | 0.9999 | ALERT |
